@@ -139,6 +139,7 @@ int main()
 
         }
 
+        
         if(current_window == "about") {
 
             ClearBackground(LIGHTGRAY);
